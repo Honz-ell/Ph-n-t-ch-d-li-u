@@ -104,3 +104,24 @@ results_df = results_df[results_df['pvalue'] < 0.05].sort_values(by='coef', asce
 
 print("\nCác biến có ý nghĩa thống kê (p < 0.05):")
 print(results_df)
+
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Lấy Top 10 yếu tố ảnh hưởng mạnh nhất
+top = results_df.head(10)
+
+plt.figure(figsize=(10, 6))
+# Vẽ biểu đồ thanh ngang
+sns.barplot(x=top['coef'], y=top.index, hue=top.index, palette='viridis', legend=False)
+
+plt.title("Top 10 Yếu tố Ảnh hưởng Mạnh nhất đến Lương", fontsize=14, pad=15)
+plt.xlabel("Mức tăng/giảm lương ước tính (USD)", fontsize=12)
+plt.ylabel("Yếu tố (Chức danh / Biến số)", fontsize=12)
+plt.tight_layout()
+
+# Lưu biểu đồ
+plt.savefig('D:/KTPTDL/feature_importance.png', dpi=150)
+plt.show()
+
+print("Đã lưu biểu đồ Top Factors thành công!")

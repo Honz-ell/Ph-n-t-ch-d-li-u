@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
-from sklearn.metrics import mean_squared_error, r2_score
+from sklearn.metrics import mean_squared_error, r2_score, mean_absolute_error
 
 # =============================================================================
 # 1. Đọc và chuẩn bị dữ liệu (giống file 05)
@@ -75,7 +75,8 @@ y_pred = model.predict(X_test)
 mse = mean_squared_error(y_test, y_pred)
 rmse = np.sqrt(mse)
 r2 = r2_score(y_test, y_pred)
-
+mae = mean_absolute_error(y_test, y_pred)
+print(f"Mean Absolute Error (MAE): {mae:,.2f} USD")
 print("--- ĐÁNH GIÁ TRÊN TẬP TEST ---")
 print(f"MSE: {mse:,.0f}")
 print(f"RMSE: {rmse:,.0f} USD")
@@ -96,7 +97,7 @@ plt.figure(figsize=(12,5))
 
 plt.subplot(1,2,1)
 plt.scatter(y_pred, residuals, alpha=0.3)
-plt.axhline(y=0, color='red', linestyle='--')
+plt.axhline(y=0, color='red', linestyle='--',linewidth=2)
 plt.xlabel('Giá trị dự đoán (Predicted)')
 plt.ylabel('Phần dư (Residuals)')
 plt.title('Residual Plot')

@@ -1,9 +1,5 @@
 # -*- coding: utf-8 -*-
-"""
-Multiple Linear Regression with statsmodels
-- Xử lý lỗi object bằng cách ép kiểu bool -> int
-- Kiểm tra và loại bỏ NaN
-"""
+
 
 import pandas as pd
 import numpy as np
@@ -113,6 +109,7 @@ print("\n" + "="*60)
 print("KẾT QUẢ HỒI QUY (statsmodels)")
 print("="*60)
 print(model.summary())
+print(f"Hệ số Adjusted R-squared: {model.rsquared_adj:.4f}")
 
 # =============================================================================
 # 7. Đánh giá trên tập test với sklearn

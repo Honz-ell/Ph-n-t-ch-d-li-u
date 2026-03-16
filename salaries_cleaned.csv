@@ -373,7 +373,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Machine Learning Engineer,184000,USD,184000,US,100,US,M,2,1,Remote
 2024,MI,FT,Data Analyst,174000,USD,174000,US,0,US,M,1,1,On-site
 2024,MI,FT,Data Analyst,132000,USD,132000,US,0,US,M,1,1,On-site
-2024,SE,FT,Analytics Engineer,720000,USD,720000,US,0,US,M,2,1,On-site
 2024,SE,FT,Analytics Engineer,170000,USD,170000,US,0,US,M,2,1,On-site
 2024,SE,FT,Machine Learning Engineer,200000,USD,200000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Scientist,111000,USD,111000,US,0,US,M,2,1,On-site
@@ -1563,7 +1562,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Data Engineer,104000,USD,104000,US,0,US,M,2,1,On-site
 2024,EN,FT,Data Analyst,40000,USD,40000,BR,0,BR,M,0,1,On-site
 2024,EN,FT,Data Analyst,30000,USD,30000,BR,0,BR,M,0,1,On-site
-2024,SE,FT,Machine Learning Engineer,550000,USD,550000,US,0,US,M,2,1,On-site
 2024,SE,FT,Machine Learning Engineer,310000,USD,310000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Integration Engineer,148000,USD,148000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Integration Engineer,100000,USD,100000,US,0,US,M,2,1,On-site
@@ -1754,7 +1752,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,MI,FT,Cloud Database Engineer,106000,USD,106000,US,0,US,M,1,1,On-site
 2024,SE,FT,Data Architect,160000,USD,160000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Architect,110000,USD,110000,US,0,US,M,2,1,On-site
-2024,MI,FT,Machine Learning Scientist,720000,USD,720000,US,0,US,M,1,1,On-site
 2024,MI,FT,Machine Learning Scientist,170000,USD,170000,US,0,US,M,1,1,On-site
 2024,EN,FT,Data Analyst,181610,USD,181610,US,0,US,M,0,1,On-site
 2024,SE,FT,Research Scientist,321000,USD,321000,US,0,US,M,2,1,On-site
@@ -1875,7 +1872,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Data Science,244868,USD,244868,US,0,US,M,2,1,On-site
 2024,MI,FT,Data Engineer,168000,USD,168000,US,0,US,M,1,1,On-site
 2024,MI,FT,Data Engineer,158000,USD,158000,US,0,US,M,1,1,On-site
-2024,SE,FT,Data Scientist,720000,USD,720000,US,100,US,M,2,1,Remote
 2024,SE,FT,Machine Learning Engineer,112800,EUR,125333,LT,0,LT,M,2,1,On-site
 2024,SE,FT,Machine Learning Engineer,73200,EUR,81333,LT,0,LT,M,2,1,On-site
 2024,SE,FT,Business Intelligence,192500,USD,192500,US,0,US,M,2,1,On-site
@@ -2089,9 +2085,7 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Data Engineer,155175,USD,155175,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Scientist,244800,USD,244800,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Scientist,172000,USD,172000,US,0,US,M,2,1,On-site
-2024,SE,FT,Research Scientist,600000,USD,600000,US,0,US,M,2,1,On-site
 2024,SE,FT,Research Scientist,280000,USD,280000,US,0,US,M,2,1,On-site
-2024,SE,FT,Prompt Engineer,600000,USD,600000,US,0,US,M,2,1,On-site
 2024,SE,FT,Prompt Engineer,280000,USD,280000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Science,180000,USD,180000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Science,160000,USD,160000,US,0,US,M,2,1,On-site
@@ -2206,7 +2200,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,EN,FT,Data Analyst,73756,USD,73756,US,0,US,M,0,1,On-site
 2024,EN,FT,Data Analyst,61463,USD,61463,US,0,US,M,0,1,On-site
 2024,MI,FT,Data Engineer,167500,USD,167500,US,0,US,M,1,1,On-site
-2024,MI,FT,AI Architect,800000,USD,800000,CA,100,CA,M,1,1,Remote
 2023,EN,FT,Data DevOps Engineer,44382,EUR,47918,NL,50,NL,L,0,2,Hybrid
 2024,EN,FT,Data Analyst,40100,EUR,44555,LT,0,LT,M,0,1,On-site
 2024,EN,FT,Data Analyst,28069,EUR,31187,LT,0,LT,M,0,1,On-site
@@ -2596,7 +2589,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Analytics Engineer,131600,USD,131600,FR,0,FR,M,2,1,On-site
 2024,SE,FT,Data Engineer,76500,USD,76500,US,0,US,M,2,1,On-site
 2024,MI,FT,Data Analyst,81200,USD,81200,US,0,US,M,1,1,On-site
-2024,SE,FT,Research Engineer,600000,USD,600000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Analyst,149300,USD,149300,US,0,US,M,2,1,On-site
 2024,MI,FT,Data Science,128000,USD,128000,US,0,US,M,1,1,On-site
 2024,MI,FT,Data Science,81500,USD,81500,US,0,US,M,1,1,On-site
@@ -2730,14 +2722,11 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Research Analyst,70000,GBP,87500,GB,0,GB,M,2,1,On-site
 2024,SE,FT,Data Science,288400,USD,288400,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Science,144200,USD,144200,US,0,US,M,2,1,On-site
-2024,MI,FT,ML Engineer,530000,USD,530000,US,0,US,M,1,1,On-site
 2024,MI,FT,ML Engineer,440000,USD,440000,US,0,US,M,1,1,On-site
 2024,EN,FT,Machine Learning Engineer,171600,USD,171600,US,0,US,M,0,1,On-site
 2024,SE,FT,Data Analyst,175000,USD,175000,US,100,US,M,2,1,Remote
-2024,EN,FT,Data Analyst,774000,USD,774000,MX,0,MX,M,0,1,On-site
 2024,EN,FT,Data Analyst,85900,USD,85900,MX,0,MX,M,0,1,On-site
 2024,SE,FT,Data Engineer,313000,USD,313000,US,100,US,M,2,1,Remote
-2024,MI,FT,Analytics Engineer,720000,USD,720000,US,0,US,M,1,1,On-site
 2024,MI,FT,Analytics Engineer,170000,USD,170000,US,0,US,M,1,1,On-site
 2024,SE,FT,Research Scientist,321000,USD,321000,US,100,US,M,2,1,Remote
 2024,SE,FT,Research Scientist,214000,USD,214000,US,100,US,M,2,1,Remote
@@ -3119,7 +3108,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Research Scientist,164000,USD,164000,US,100,US,M,2,1,Remote
 2024,MI,FT,Data Scientist,144650,USD,144650,US,0,US,M,1,1,On-site
 2024,MI,FT,Data Scientist,86800,USD,86800,US,0,US,M,1,1,On-site
-2024,SE,FT,Data Scientist,720000,USD,720000,US,0,US,M,2,1,On-site
 2024,MI,CT,Data Analyst Lead,200000,NZD,125000,NZ,50,NZ,S,1,0,Hybrid
 2024,MI,FT,Business Intelligence Analyst,42000,GBP,52500,GB,50,GB,L,1,2,Hybrid
 2024,EN,FT,Business Intelligence,142000,USD,142000,US,0,US,M,0,1,On-site
@@ -3192,7 +3180,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Data Architect,187370,USD,187370,US,0,US,M,2,1,On-site
 2024,SE,FT,Research Scientist,382320,USD,382320,US,0,US,M,2,1,On-site
 2024,SE,FT,Research Scientist,302840,USD,302840,US,0,US,M,2,1,On-site
-2024,SE,FT,Analytics Engineer,750000,USD,750000,US,0,US,M,2,1,On-site
 2024,SE,FT,Analytics Engineer,150000,USD,150000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Analyst,144700,USD,144700,US,100,US,M,2,1,Remote
 2024,SE,FT,Data Analyst,96500,USD,96500,US,100,US,M,2,1,Remote
@@ -3305,7 +3292,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,ML Engineer,230797,USD,230797,US,100,US,M,2,1,Remote
 2024,EN,FT,Data Scientist,36000,EUR,40000,EE,0,EE,M,0,1,On-site
 2024,SE,FT,Data Analyst,126667,USD,126667,US,0,US,M,2,1,On-site
-2024,MI,FT,Machine Learning Scientist,750000,USD,750000,US,0,US,M,1,1,On-site
 2024,MI,FT,Machine Learning Scientist,150000,USD,150000,US,0,US,M,1,1,On-site
 2024,SE,FT,Data Engineer,139700,USD,139700,US,0,US,M,2,1,On-site
 2024,MI,FT,Research Engineer,360000,USD,360000,US,0,US,M,1,1,On-site
@@ -3516,7 +3502,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Data Scientist,185400,USD,185400,US,100,US,M,2,1,Remote
 2024,SE,FT,Data Scientist,92700,USD,92700,US,100,US,M,2,1,Remote
 2024,SE,FT,Data Science,70000,USD,70000,US,0,US,M,2,1,On-site
-2024,SE,FT,Data Analyst,750000,USD,750000,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Scientist,220800,USD,220800,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Scientist,124800,USD,124800,US,0,US,M,2,1,On-site
 2024,SE,FT,Machine Learning Engineer,254400,USD,254400,US,0,US,M,2,1,On-site
@@ -3944,13 +3929,11 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2024,SE,FT,Data Scientist,94400,USD,94400,US,100,US,M,2,1,Remote
 2024,SE,FT,Machine Learning Engineer,258100,USD,258100,US,0,US,M,2,1,On-site
 2024,SE,FT,Machine Learning Engineer,151900,USD,151900,US,0,US,M,2,1,On-site
-2024,MI,FT,Research Engineer,720000,USD,720000,US,0,US,M,1,1,On-site
 2024,MI,FT,Research Engineer,100000,USD,100000,US,0,US,M,1,1,On-site
 2024,SE,FT,Data Engineer,140000,GBP,175000,GB,0,GB,M,2,1,On-site
 2024,SE,FT,Data Analyst,171000,USD,171000,US,0,US,M,2,1,On-site
 2024,MI,FT,Data Analyst,158000,USD,158000,US,0,US,M,1,1,On-site
 2024,MI,FT,Data Analyst,106000,USD,106000,US,0,US,M,1,1,On-site
-2024,MI,FT,Research Scientist,720000,USD,720000,US,0,US,M,1,1,On-site
 2024,SE,FT,Data Analyst,140130,USD,140130,US,0,US,M,2,1,On-site
 2024,SE,FT,Data Analyst,84870,USD,84870,US,0,US,M,2,1,On-site
 2024,MI,FT,Business Intelligence Developer,117750,USD,117750,US,0,US,M,1,1,On-site
@@ -4389,11 +4372,9 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2023,SE,FT,Data Analyst,46200,USD,46200,US,0,US,M,2,1,On-site
 2023,SE,FT,Data Scientist,272400,USD,272400,US,0,US,M,2,1,On-site
 2023,SE,FT,Data Scientist,155600,USD,155600,US,0,US,M,2,1,On-site
-2023,MI,FT,Machine Learning Scientist,750000,USD,750000,US,0,US,M,1,1,On-site
 2023,MI,FT,Machine Learning Scientist,150000,USD,150000,US,0,US,M,1,1,On-site
 2023,EN,FT,Data Analyst,115000,USD,115000,US,0,US,M,0,1,On-site
 2023,EN,FT,Data Analyst,95000,USD,95000,US,0,US,M,0,1,On-site
-2023,MI,FT,Machine Learning Engineer,750000,USD,750000,US,0,US,M,1,1,On-site
 2023,MI,FT,Machine Learning Engineer,150000,USD,150000,US,0,US,M,1,1,On-site
 2023,SE,FT,Computer Vision Engineer,351000,USD,351000,US,0,US,M,2,1,On-site
 2023,SE,FT,Computer Vision Engineer,171000,USD,171000,US,0,US,M,2,1,On-site
@@ -4659,7 +4640,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2023,MI,FT,Data Engineer,86000,USD,86000,US,100,US,M,1,1,Remote
 2023,EN,FT,Research Analyst,179000,USD,179000,US,0,US,M,0,1,On-site
 2023,EN,FT,Research Analyst,112000,USD,112000,US,0,US,M,0,1,On-site
-2023,SE,FT,Analytics Engineer,700000,USD,700000,US,100,US,M,2,1,Remote
 2023,SE,FT,Analytics Engineer,150000,USD,150000,US,100,US,M,2,1,Remote
 2023,SE,FT,Data Scientist,179000,USD,179000,US,100,US,M,2,1,Remote
 2023,SE,FT,Data Scientist,112000,USD,112000,US,100,US,M,2,1,Remote
@@ -5136,7 +5116,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2023,EN,FT,Data Analyst,26800,GBP,32974,GB,0,GB,M,0,1,On-site
 2023,SE,FT,Data Analyst,165000,USD,165000,US,100,US,M,2,1,Remote
 2023,SE,FT,Data Analyst,140000,USD,140000,US,100,US,M,2,1,Remote
-2023,MI,FT,Analytics Engineer,700000,USD,700000,US,100,US,M,1,1,Remote
 2023,MI,FT,Analytics Engineer,150000,USD,150000,US,100,US,M,1,1,Remote
 2023,MI,FT,Data Analyst,167000,USD,167000,US,0,US,M,1,1,On-site
 2023,MI,FT,Data Analyst,121000,USD,121000,US,0,US,M,1,1,On-site
@@ -5169,7 +5148,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2023,SE,FT,Machine Learning Engineer,142000,USD,142000,US,0,US,M,2,1,On-site
 2023,SE,FT,Research Scientist,240000,USD,240000,US,100,US,M,2,1,Remote
 2023,SE,FT,Research Scientist,210000,USD,210000,US,100,US,M,2,1,Remote
-2023,MI,FT,Data Engineer,750000,USD,750000,US,0,US,M,1,1,On-site
 2023,MI,FT,Data Engineer,150000,USD,150000,US,0,US,M,1,1,On-site
 2023,SE,FT,Data Science Consultant,145000,USD,145000,US,0,US,M,2,1,On-site
 2023,SE,FT,Data Science Consultant,128000,USD,128000,US,0,US,M,2,1,On-site
@@ -5243,7 +5221,6 @@ work_year,experience_level,employment_type,job_title,salary,salary_currency,sala
 2023,SE,FT,Data Engineer,139700,USD,139700,US,100,US,M,2,1,Remote
 2023,SE,FT,Data Scientist,188000,USD,188000,US,100,US,M,2,1,Remote
 2023,SE,FT,Data Scientist,139000,USD,139000,US,100,US,M,2,1,Remote
-2023,SE,FT,Data Scientist,750000,USD,750000,US,0,US,M,2,1,On-site
 2023,SE,FT,Data Engineer,160000,USD,160000,US,0,US,M,2,1,On-site
 2023,MI,FT,Data Manager,127000,USD,127000,US,100,US,M,1,1,Remote
 2023,MI,FT,Data Manager,65000,USD,65000,US,100,US,M,1,1,Remote
